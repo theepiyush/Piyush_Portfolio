@@ -1,0 +1,32 @@
+/* ==========================
+   CSS VARIABLES
+========================== */
+
+:root{
+
+    /* Colors */
+
+    --primary-color:#2563EB;
+    --secondary-color:#1E293B;
+    --accent-color:#14B8A6;
+
+    --white:#FFFFFF;
+    --light:#F8FAFC;
+    --gray:#64748B;
+    --dark:#0F172A;
+
+    /* Fonts */
+
+    --heading-font:'Poppins', sans-serif;
+    --body-font:'Segoe UI', sans-serif;
+
+    /* Spacing */
+
+    --section-padding:100px;
+    --container-width:1200px;
+
+    /* Shadow */
+
+    --shadow:0 10px 30px rgba(0,0,0,0.1);
+
+}
