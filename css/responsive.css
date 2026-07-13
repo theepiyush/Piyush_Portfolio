@@ -1,1 +1,299 @@
 /* Mobile Responsive CSS */
+/* ==========================
+   TABLET
+========================== */
+
+@media (max-width:992px){
+
+    .hero-container,
+    .about-container,
+    .contact-container{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+    .hero-description{
+
+        width:100%;
+        max-width:600px;
+        margin:auto;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-image{
+
+        margin-top:50px;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .footer-content{
+
+        grid-template-columns:1fr;
+        text-align:center;
+
+    }
+
+}
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px){
+
+    .navbar{
+
+        height:70px;
+
+    }
+
+    .nav-menu{
+
+        display:none;
+
+    }
+
+    .hire-btn{
+
+        display:none;
+
+    }
+
+    .hamburger{
+
+        display:flex;
+        flex-direction:column;
+        gap:5px;
+        cursor:pointer;
+
+    }
+
+    .hamburger span{
+
+        width:28px;
+        height:3px;
+
+        background:var(--dark);
+
+        border-radius:5px;
+
+    }
+
+    .hero-title{
+
+        font-size:3rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:1.6rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .about-info{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================
+   MOBILE
+========================== */
+
+@media (max-width:768px){
+
+    .navbar{
+
+        height:70px;
+
+    }
+
+    .nav-menu{
+
+        display:none;
+
+    }
+
+    .hire-btn{
+
+        display:none;
+
+    }
+
+    .hamburger{
+
+        display:flex;
+        flex-direction:column;
+        gap:5px;
+        cursor:pointer;
+
+    }
+
+    .hamburger span{
+
+        width:28px;
+        height:3px;
+
+        background:var(--dark);
+
+        border-radius:5px;
+
+    }
+
+    .hero-title{
+
+        font-size:3rem;
+
+    }
+
+    .hero-subtitle{
+
+        font-size:1.6rem;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .about-info{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skills-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================
+   SMALL MOBILE
+========================== */
+
+@media (max-width:480px){
+
+    .container{
+
+        width:92%;
+
+    }
+
+    .hero-title{
+
+        font-size:2.4rem;
+
+    }
+
+    .section-heading h2{
+
+        font-size:2rem;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+}
+/* ==========================
+   MOBILE NAVIGATION
+========================== */
+
+@media (max-width:768px){
+
+    .nav-menu{
+
+        position:absolute;
+
+        top:70px;
+        left:-100%;
+
+        width:100%;
+
+        background:#ffffff;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:25px;
+
+        padding:30px 0;
+
+        box-shadow:0 10px 20px rgba(0,0,0,.08);
+
+        transition:.3s;
+
+    }
+
+    .nav-menu.active{
+
+        left:0;
+
+    }
+
+}
